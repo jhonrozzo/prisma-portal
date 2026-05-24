@@ -1,0 +1,123 @@
+{
+  "acf": {
+    "hero_eyebrow": "ESTRATEGIA • EJECUCIÓN • RESULTADOS",
+    "hero_title": "Transformamos crecimiento en rentabilidad medible.",
+    "hero_description": "Ejecutamos modelos comerciales que aumentan ventas, optimizan inventarios y protegen el margen.",
+    "hero_cta": "DIAGNOSTIQUEMOS TU NEGOCIO",
+    "hero_gtm_eyebrow": "CONSULTORÍA ESPECIALIZADA EN",
+    "hero_gtm_tags": ["Retail", "B2B", "B2C", "Ecommerce", "Marketing digital", "y Omnicanal"],
+    
+    "problem_eyebrow": "IMPACTO TÍPICO EN NUESTROS PROYECTOS",
+    "problem_title": "Trabajamos con compañías que buscan crecer con estructura, no con improvisación.",
+    "problem_description": "El crecimiento acelerado sin disciplina erosiona los márgenes y satura las operaciones. Identificamos y corregimos las fugas de valor en tu cadena de comercialización.",
+    "problem_list": [
+      { "number": "+18% – 30%", "metric": "Crecimiento en ventas", "text": "Reestructuración comercial + optimización de portafolio" },
+      { "number": "+5 – 12", "metric": "Puntos de margen EBITDA", "text": "Disciplina comercial + gestión de margen" },
+      { "number": "-20% – 35%", "metric": "Reducción de inventario", "text": "Optimización de supply chain que impulsa la rentabilidad" }
+    ],
+    
+    "solution_eyebrow": "CÓMO PENSAMOS EL CRECIMIENTO",
+    "solution_title": "Estrategia sin ejecución no es estrategia.",
+    "solution_description": "El crecimiento sostenible no depende de vender más. Depende de diseñar, ejecutar y medir lo que realmente genera valor.",
+    "solution_phases": [
+      { "title": "Entendemos el negocio a profundidad", "description": "Analizamos la P&L, identificamos cuellos de botella y modelamos el potencial comercial real." },
+      { "title": "Diseñamos la estrategia correcta", "description": "Estructuramos canales B2B, B2C y D2C alineados con el margen operativo." },
+      { "title": "Ejecutamos con disciplina y foco", "description": "Acompañamos a la fuerza de ventas en campo e implementamos procesos de supply chain integrados." },
+      { "title": "Medimos, ajustamos y escalamos", "description": "Establecemos tableros de control con KPIs claros y gobernanza de metas financieras." }
+    ],
+    
+    "results_eyebrow": "CASOS DE ÉXITO",
+    "results_title": "Nuestro trabajo se mide en el estado de resultados.",
+    "results_metrics": [
+      { "number": "+18%", "metric": "VENTAS", "description": "Reestructuración comercial + optimización de portafolio" },
+      { "number": "+7", "metric": "PTS EBITDA", "description": "Disciplina comercial + gestión de margen" },
+      { "number": "-25%", "metric": "INVENTARIO", "description": "Optimización de supply chain que impulsa la rentabilidad" }
+    ]
+  },
+  "services": [
+    { 
+      "title": "EXPANSIÓN DE CANALES",
+      "desc": "Diseñamos y optimizamos modelos B2B, B2C y D2C. Estructuramos redes de distribución y retail con foco en escalabilidad."
+    },
+    { 
+      "title": "MARKETING DIGITAL Y GTM",
+      "desc": "Definimos posicionamiento y planes de lanzamiento. Marketing estratégico para generar demanda real y sostenida."
+    },
+    { 
+      "title": "ECOMMERCE Y OMNICANALIDAD",
+      "desc": "Integramos canales físicos y digitales. Optimizamos plataformas eCommerce (B2B/B2C) para maximizar la conversión."
+    },
+    { 
+      "title": "DATOS E INTELIGENCIA ARTIFICIAL",
+      "desc": "Implementamos IA, modelos predictivos y tableros de control con KPI claros para tomar decisiones estratégicas basadas en datos."
+    },
+    { 
+      "title": "GOBIERNO COMERCIAL Y RENTABILIDAD",
+      "desc": "Establecemos políticas de pricing, optimizamos márgenes y aseguramos control financiero mientras el negocio escala."
+    },
+    { 
+      "title": "COACHING Y ALINEACIÓN",
+      "desc": "Fortalecemos el liderazgo y entrenamos equipos comerciales en gestión por indicadores y foco en resultados."
+    }
+  ],
+  "team": [
+    {
+      "id": "alejandra",
+      "name": "Alejandra Cely",
+      "role": "CEO",
+      "img": "alejaImg",
+      "subtitle": "Más de 20 años liderando resultados comerciales en retail, B2B y omnicanal.",
+      "points": [
+        "Expansión en múltiples países",
+        "Más de 1,000 aperturas",
+        "Gestión de ventas, margen y rotación",
+        "Modelos omnicanal implementados",
+        "Responsabilidad directa sobre resultados comerciales, margen y expansión"
+      ]
+    },
+    {
+      "id": "william",
+      "name": "William Baquero",
+      "role": "Socio Consultor",
+      "img": "williamImg",
+      "subtitle": "+13 años generando impacto en Supply Chain, planeación integrada y rentabilidad del negocio",
+      "points": [
+        "Planeación estrategica integrada (S&OP / IBP)",
+        "Optimización de inventarios y eficiencia operativa",
+        "Planeación de demanda y abastecimiento",
+        "Gestión de KPIs y performance operacional",
+        "Analítica avanzada y Business Intelligence"
+      ]
+    },
+    {
+      "id": "jhon",
+      "name": "Jhon Rozo",
+      "role": "Socio consultor",
+      "img": "jhonImg",
+      "subtitle": "+12 años liderando la evolución digital en retail, integrando ecommerce, datos y automatización.",
+      "points": [
+        "Ecommerce multi-país (VTEX & Shopify)",
+        "Implementación de soluciones con IA",
+        "Arquitecturas digitales y omnicanalidad",
+        "Liderazgo de equipos y proyectos estratégicos",
+        "Analítica y performance (GA4, BI)",
+        "Automatización de procesos y eficiencia"
+      ]
+    }
+  ],
+  "clients": [
+    { "name": "falabella.", "fontFamily": "Times New Roman, serif", "fontWeight": "normal", "fontSize": "28" },
+    { "name": "éxito", "fontFamily": "var(--font-body)", "fontWeight": "900", "fontSize": "24" },
+    { "name": "SIMAN", "fontFamily": "var(--font-body)", "fontWeight": "normal", "fontSize": "24" },
+    { "name": "ara", "fontFamily": "Times New Roman, serif", "fontWeight": "normal", "fontSize": "28" },
+    { "name": "PriceSmart", "fontFamily": "var(--font-body)", "fontWeight": "normal", "fontSize": "20" },
+    { "name": "cencosud", "fontFamily": "var(--font-body)", "fontWeight": "normal", "fontSize": "20", "letterSpacing": "-0.05em" }
+  ],
+  "contact": {
+    "cta_title": "No es teoría. Es ejecución.",
+    "cta_subtitle": "Hablemos de lo que podemos lograr juntos.",
+    "cta_button": "CONSTRUYAMOS TU PLAN DE CRECIMIENTO",
+    "form_title": "Es hora de escalar con precisión.",
+    "form_desc": "No permitas que el crecimiento de tu organización dependa de la inercia. Agenda una sesión estratégica de alto nivel y evaluemos el techo real de tu empresa."
+  }
+}
